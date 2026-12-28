@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — ชื่อ-นามสกุล | UI/UX Design & Frontend Developer</title>
+  <meta name="description"
+    content="แฟ้มสะสมผลงานสำหรับสมัครงาน รวบรวมงานออกแบบ UI/UX ใน Figma และโปรเจกต์จบปี 4 ที่เปิดใช้งานจริงบนเซิร์ฟเวอร์" />
+  <meta name="theme-color" content="#FAFAF8" />
+
+  <!-- Fonts: Plus Jakarta Sans (Latin headings) + IBM Plex Sans Thai (crisp Thai UI) + JetBrains Mono (tags/meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Skip to content for accessibility -->
+  <a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="กลับขึ้นด้านบน">
+        <span class="brand-mark" id="brandMark">AR</span>
+        <span class="brand-text">
+          <span class="brand-name" id="brandName">อรรถพล รัตนพงศ์</span>
+          <span class="brand-role" id="brandRoleShort">Portfolio</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="เมนูหลัก">
+        <a href="#senior-project" class="nav-link">โปรเจกต์จบ</a>
+        <a href="#figma-works" class="nav-link">งาน Figma</a>
+        <a href="#about" class="nav-link">เกี่ยวกับฉัน</a>
+        <a href="#contact" class="nav-link">ติดต่อ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" id="headerResumeBtn" class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="เปิดเมนู"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#senior-project" class="mobile-nav-link">โปรเจกต์จบปี 4</a>
+        <a href="#figma-works" class="mobile-nav-link">งานออกแบบ Figma</a>
+        <a href="#about" class="mobile-nav-link">เกี่ยวกับและทักษะ</a>
+        <a href="#contact" class="mobile-nav-link">ติดต่อสอบถาม</a>
+        <a href="#" id="mobileResumeBtn" class="btn btn-primary btn-block" target="_blank" rel="noopener noreferrer">
+          ดาวน์โหลด Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill" id="availabilityBadge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="availabilityText">พร้อมเริ่มงาน · Open to Work</span>
+          </div>
+
+          <h1 class="hero-title" id="heroHeadline">
+            ออกแบบอินเทอร์เฟซที่เรียบร้อย<br />
+            และพัฒนาเป็นเว็บที่ใช้งานได้จริง
+          </h1>
+
+          <p class="hero-subtitle" id="heroSubtitle">
+            สวัสดีครับ ผมนักศึกษาชั้นปีที่ 4 ที่ชื่นชอบงานออกแบบ UI/UX ด้วย Figma
+            และการพัฒนา Frontend จนนำโปรเจกต์จบขึ้นเซิร์ฟเวอร์ให้ทดลองใช้งานจริงได้แล้ว
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#senior-project" class="btn btn-primary">
+              <span>ดูโปรเจกต์จบปี 4</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#figma-works" class="btn btn-secondary">
+              <span>ดูผลงาน Figma</span>
+            </a>
+          </div>
+
+          <div class="hero-links" id="heroSocialLinks" aria-label="ลิงก์โปรไฟล์">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+
+        <!-- Calm Editorial Profile Card -->
+        <aside class="profile-card reveal" aria-label="ข้อมูลย่อผู้สมัคร">
+          <div class="profile-card-top">
+            <div class="profile-avatar" id="profileAvatar">
+              <span id="profileInitials">AR</span>
+            </div>
+            <div class="profile-meta">
+              <p class="profile-fullname" id="profileFullName">อรรถพล รัตนพงศ์</p>
+              <p class="profile-title" id="profileTitle">UI/UX Designer &amp; Frontend Developer</p>
+            </div>
+          </div>
+
+          <div class="profile-divider"></div>
+
+          <dl class="profile-facts" id="profileFacts">
+            <!-- Rendered by script.js -->
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 01: Featured Senior Project (Deployed) -->
+    <section class="section section-alt" id="senior-project">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span class="mono">01</span> · FEATURED PROJECT</p>
+            <h2 class="section-title">โปรเจกต์จบปี 4 ที่เปิดใช้งานจริง</h2>
+          </div>
+          <p class="section-desc">
+            ผลงานหลักที่ดูแลครบทุกขั้นตอน ตั้งแต่วิเคราะห์ปัญหา ออกแบบ UI/UX ใน Figma พัฒนาเว็บแอปพลิเคชัน ไปจนถึงการ
+            Deploy ขึ้นเซิร์ฟเวอร์จริง
+          </p>
+        </div>
+
+        <article class="senior-card reveal" id="seniorProjectCard">
+          <!-- Rendered by script.js -->
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 02: Figma Design Showcase -->
+    <section class="section" id="figma-works">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <p class="section-eyebrow"><span class="mono">02</span> · FIGMA SHOWCASE</p>
+            <h2 class="section-title">งานออกแบบ UI/UX &amp; Design System</h2>
+            <p class="section-desc">
+              รวมผลงานออกแบบหน้าจอ โฟลว์การใช้งาน และระบบคอมโพเนนต์ที่สามารถคลิกดูรายละเอียดหรือเปิดดูไฟล์ Figma
+              ได้ทันที
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="กรองประเภทงานออกแบบ" id="figmaFilterTabs">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+
+        <div class="projects-grid" id="figmaProjectsGrid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: About, Education & Skills -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow"><span class="mono">03</span> · ABOUT &amp; CAPABILITIES</p>
+            <h2 class="section-title">เกี่ยวกับฉันและทักษะหลัก</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3 class="card-heading">ประวัติโดยย่อ</h3>
+            <p class="about-bio" id="aboutBio"></p>
+
+            <div class="edu-block">
+              <h4 class="sub-heading">การศึกษา</h4>
+              <div id="educationList">
+                <!-- Rendered by script.js -->
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-column reveal">
+            <div class="about-card">
+              <h3 class="card-heading">ทักษะและเครื่องมือที่ใช้ทำงาน</h3>
+              <div class="skills-groups" id="skillsGroups">
+                <!-- Rendered by script.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-eyebrow"><span class="mono">04</span> · CONTACT</p>
+            <h2 class="contact-title">ยินดีที่ได้พูดคุยกันครับ</h2>
+            <p class="contact-desc" id="contactDesc">
+              หากต้องการสอบถามรายละเอียดผลงานเพิ่มเติม นัดสัมภาษณ์ หรือขอไฟล์เรซูเม่ฉบับเต็ม
+              สามารถติดต่อได้ผ่านอีเมลหรือช่องทางด้านล่างได้เลยครับ
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-copy-box">
+              <span class="email-text" id="contactEmailText">example.portfolio@email.com</span>
+              <button type="button" class="btn btn-sm btn-primary" id="copyEmailBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyEmailLabel">คัดลอกอีเมล</span>
+              </button>
+            </div>
+
+            <div class="contact-links" id="contactLinksRow">
+              <!-- Rendered by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footerCopy">© 2026 อรรถพล รัตนพงศ์ · Built for Job Application</p>
+      <a href="#top" class="footer-top-link">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study & Figma Preview Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow" id="modalEyebrow">Case Study</p>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="ปิดหน้าต่าง">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" id="modalModeTabs" hidden>
+        <button type="button" class="modal-tab active" data-mode="overview">สรุป Case Study</button>
+        <button type="button" class="modal-tab" data-mode="figma">Figma Preview</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="modal-footer" id="modalFooter">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+
+</html>
