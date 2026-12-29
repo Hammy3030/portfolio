@@ -28,7 +28,7 @@ window.PORTFOLIO_DATA = {
     resumeUrl: "./assets/resume.pdf?v=2",
     location: "กรุงเทพมหานคร, ประเทศไทย",
     facts: [
-      { label: "ตำแหน่งที่สนใจ", value: "UX/UI" },
+      { label: "ตำแหน่งที่สนใจ", value: "UX/UI designer" },
       { label: "ระดับการศึกษา", value: "ปริญญาตรี (บัณฑิตจบใหม่)" },
       { label: "สถานที่ทำงาน", value: "พร้อมย้ายจังหวัด (Hybrid/Remote)" },
       { label: "สถานะโปรเจกต์จบ", value: "Deploy ขึ้นเซิร์ฟเวอร์แล้ว" },
