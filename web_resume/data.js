@@ -329,7 +329,8 @@ window.PORTFOLIO_DATA = {
           "Canva",
           "Interactive Prototype",
           "Auto Layout & Variants",
-          "Responsive Web",
+          "Responsive Web","Sitemap","User Scenario","Usability Testing"
+          
         ],
       },
       {
@@ -341,7 +342,7 @@ window.PORTFOLIO_DATA = {
           "Vercel",
           "Node.js / Express",
           "Git & GitHub",
-          "REST API Integration",
+          "REST API Integration","MongoDB","Draw.io","VS Code"
 
         ],
       },
@@ -354,7 +355,7 @@ window.PORTFOLIO_DATA = {
           "Problem Solving",
           "Team Collaboration",
           "Positive Attitude",
-          "Emotional Intelligence"
+          "Emotional Intelligence","User-Centered Mindset","Detail-Oriented","Time Management"
         ],
       },
     ],
