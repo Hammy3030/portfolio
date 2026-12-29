@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     initials: "PA",
     fullName: "พัชรพงษ์ พูนทรัพย์อมร",
     roleShort: "Portfolio",
-    roleTitle: "UI/UX Designer & Frontend Developer",
+    roleTitle: "UX/UI",
     // ถ้ามีรูปโปรไฟล์จริง ให้นำไฟล์ใส่ ./assets/profile.jpg แล้วเปลี่ยน path นี้เป็น "./assets/profile.jpg"
     avatarImage: "assets/profile.jpg",
     // ตั้งเป็น true ถ้าอยากใช้รูปเดียวกันแทนตัวย่อ PA ตรงมุมซ้ายบนด้วย (false = คงตัวย่อ PA แบบโลโก้)
