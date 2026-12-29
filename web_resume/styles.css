@@ -573,15 +573,13 @@ code {
 
 .section-header-row {
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: nowrap;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
 }
 
 .section-header-row > div:first-child {
-  flex: 1 1 auto;
-  min-width: 0;
+  width: 100%;
 }
 
 .section-eyebrow {
@@ -818,14 +816,13 @@ code {
 
 .filter-tabs {
   display: inline-flex;
-  flex-wrap: nowrap;
-  flex-shrink: 0;
-  margin-left: auto;
+  flex-wrap: wrap;
   gap: 4px;
   padding: 4px;
   background: var(--bg-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
+  max-width: 100%;
 }
 
 .filter-btn {
@@ -1541,6 +1538,10 @@ code {
 }
 
 @media (max-width: 720px) {
+  .filter-tabs {
+    border-radius: var(--radius-md);
+  }
+
   .site-nav,
   #headerResumeBtn {
     display: none;
