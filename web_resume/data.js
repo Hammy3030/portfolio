@@ -364,7 +364,7 @@ window.PORTFOLIO_DATA = {
     desc: "หากต้องการสอบถามรายละเอียดผลงานเพิ่มเติม นัดสัมภาษณ์ หรือขอไฟล์เรซูเม่ฉบับเต็ม สามารถคัดลอกอีเมลหรือติดต่อผ่านช่องทางด้านล่างได้เลยครับ",
     links: [
       { label: "GitHub", url: "https://github.com/Hammy3030" },
-      { label: "Figma Profile", url: "https://www.figma.com/@yourusername" },
+      { label: "Figma Profile", url: "https://www.figma.com/files/team/1150082400053030827/recents-and-sharing/recently-viewed?fuid=1150082391002506888" },
       { label: "Resume (PDF)", url: "./assets/resume.pdf?v=2" },
       { label: "Line: patcharapong_3030", url: "https://line.me/ti/p/~patcharapong_3030" },
       { label: "โทร: 062-532-6758", url: "tel:0625326758" },
